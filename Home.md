@@ -1,7 +1,7 @@
 # Guida all'utilizzo di TerritoryEditor
 
 ### Guide base
-* Installazione e primo avvio
+* [Installazione e primo avvio](https://github.com/savio-99/territoryeditor-release/wiki/Installazione-e-primo-avvio)
 * Configurazione iniziale
 * Utilizzo della scheda Registri
 * Utilizzo della scheda Statistiche
