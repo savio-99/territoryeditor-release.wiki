@@ -8,7 +8,7 @@
 * Utilizzo della scheda Proclamatori
 * Utilizzo della scheda Scadenze
 * Utilizzo della scheda Cartine & Layouts
-> * Creazione della prima Cartine
+> * Creazione della prima Cartina
 > * Creazione di un Layout PDF
 * Utilizzo delle Impostazioni
 
