@@ -7,6 +7,7 @@ Per poter installare il programma è necessario scaricare l'installer su tutti i
 Per una migliore qualità prestazione nella generazione delle cartine si consiglia iniziare ad utilizzare il software dalla versione 1.2.0.
 
 Per poter scaricare l'installer andare nella pagina Release oppure [clicca qui](https://github.com/savio-99/territoryeditor-release/releases) e cliccare nell'elenco degli Assets sul file "territori-windows-x86.exe". Questo farà scaricare l'eseguibile d'installazione.
+
 ![](https://github.com/savio-99/territoryeditor-release/blob/main/image.png)
 
 Una volta scaricato l'installer, aprirlo e installare il software. Prima di effettuare il primo avvio è necessario avere il PDF del file S-13.pdf sul computer e aver creato una cartella in cui inserire tutti i dati del programma. La cartella è preferibile inserirla in un cloud sul computer in modo che si possa sincronizzare in automatico con i vari dispositivi in uso.
@@ -19,4 +20,4 @@ Al primo avvio verrà richiesto di selezionare il file S-13 e, se valido, bisogn
 
 Una volta inseriti i dati iniziali il programma sarà pronto per essere utilizzato e si visualizzerà l'interfaccia principale vuota.
 
-[Passaggio successivo](https://github.com/savio-99/territoryeditor-release/wiki/Configurazione-iniziale)
+**[Passaggio successivo](https://github.com/savio-99/territoryeditor-release/wiki/Configurazione-iniziale)**
