@@ -20,4 +20,6 @@ Al primo avvio verrà richiesto di selezionare il file S-13 e, se valido, bisogn
 
 Una volta inseriti i dati iniziali il programma sarà pronto per essere utilizzato e si visualizzerà l'interfaccia principale vuota.
 
+Video Tutorial: [Video](https://youtu.be/2Q-2ofaYous)
+
 **[Passaggio successivo](https://github.com/savio-99/territoryeditor-release/wiki/Configurazione-iniziale)**
